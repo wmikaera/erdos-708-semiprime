@@ -1,6 +1,6 @@
 # Erdős Problem #708: the exact semiprime case
 
-Private, AI-assisted research by Mikaera Workman. The [research note](Erdos708_Research_Note.pdf) contains the proposed proof. [Results](RESULTS.md) records the computational checks, and [References](REFERENCES.md) records the published background and public proof claims.
+Private research by Mikaera Workman. The [research note](Erdos708_Research_Note.pdf) contains the proposed proof. [Results](RESULTS.md) records the computational checks, and [References](REFERENCES.md) records the published background and public proof claims.
 
 ## The interval product problem
 
@@ -43,4 +43,4 @@ python3 verify_erdos708.py
 
 Run with assertions enabled. The verifier checks finite component bounds and six incidence-pattern exclusions. It also constructs the 100-input interval and a 177-element cover, then checks product divisibility. [Results](RESULTS.md) includes its full output, independent computational checks, and SHA-256 hashes of the source files.
 
-AI tools assisted with mathematical exploration, drafting, and computational verification. This is a research draft. Originality and priority remain unconfirmed, and peer review and formal verification of the full theorem remain outstanding.
+This is a research draft. Originality and priority remain unconfirmed, and peer review and formal verification of the full theorem remain outstanding.
