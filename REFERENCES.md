@@ -1,0 +1,20 @@
+# References and public proof claims
+
+Status checked on 2 December 2026 (Brisbane time).
+
+## Published background
+
+- Pál Erdős and János Surányi. *Megjegyzések egy versenyfeladathoz.* Matematikai Lapok **10** (1959), 39–48. Section 6 gives the upper bound for three inputs. Section 9 proves the unrestricted asymptotic lower bound using products of primes, including squares. The three-semiprime example on page 6 of this repository's note is classical. [1959 paper](https://www.renyi.hu/~p_erdos/1959-07.pdf)
+- Pál Erdős. *Some of my forgotten problems in number theory.* Hardy–Ramanujan Journal **15** (1992), 34–50. Section 1 revisits the interval problem and asks for an unrestricted asymptotic upper bound and the stronger $2n$ bound. [1992 paper](https://hrj.episciences.org/125/pdf)
+- Thomas F. Bloom, *Erdős Problem #708*, and the community record. We use the minimum-cover or at-most convention, which expresses a worst-case bound even when the interval contains fewer elements than that bound. [Problem entry](https://www.erdosproblems.com/708) · [Formulation and history](https://erdosproblems.ai/problems/708)
+
+## Public manuscripts, proof claims and related constructions
+
+- Haoyu Chen. *Explicit upper bounds for the Erdős–Surányi function $g(n)$.* The September 2026 claim reports $g(n)\le 12n$ with Lean verification and gives a separate proof of $g(n)\le 11n$. It also reports $2n$ when $\max A\ge 8n^3$. The expanded manuscript's collision–cycle theorem and bipartite lower constructions are relevant to the semiprime note. A November follow-up studies complete bipartite examples and how to keep higher-prime squares out of the interval. [Claim record](https://erdosproblems.ai/wiki/problems/integer_sequences/E0708/claims/2026_09_05_chen) · [Expanded manuscript, section 19](https://github.com/chy4pro/erdos-708-explicit-upper-bounds/blob/main/paper/sec_remains.tex) · [Bipartite examples](https://www.erdosproblemaday.com/day/708-chen-12n-refereed-and-a-k2t-window-at-every-size)
+- John Tripodo. *Sharp finite cases of the Erdős–Surányi interval-product problem* (November 2026). The preprint reports Lean proofs of the unrestricted values $g(4)=5$ and $g(5)=6$. Our note studies the sequence under the semiprime restriction. [Hexagon preprint](https://hexagonmath.org/2611.00694v1)
+- John Tripodo. *A coefficient-six bound for the Erdős–Surányi interval product problem* (28 November 2026). The preprint reports a Lean proof of the unrestricted bound $g(n)\le 6n+\pi(12n)$, where $\pi$ is the prime-counting function. [Hexagon preprint](https://hexagonmath.org/2611.01306v1)
+- Qingzhen Hu (corresponding human). *Partial Progress Toward the Asymptotic 2n Upper Bound for Erdős Problem #708* (27 November 2026). The manuscript reports several restricted upper bounds. Its construction for products of a fixed number of comparable primes provides a related centered example. [aiXiv preprint](https://aixiv.science/abs/aixiv.261127.000002)
+- `@begcdn`. *Erdős 708 asymptotic proof claim* (29 November 2026). The submission claims that for every $\varepsilon>0$ and all sufficiently large $n$, $g(n)\le(2+\varepsilon)n$ for unrestricted inputs in the at-most convention. The submission links a successful hosted Lean replay against a proposed corrected catalogue statement. The catalogue pull request was open and unmerged when checked. The status check covered the catalogue submission and the author's verification report. [Proof repository](https://github.com/begcdn/erdos-708) · [Catalogue submission](https://github.com/lefttosolve2/open-math-agents/pull/61290) · [Linked hosted replay](https://github.com/begcdn/erdos-708/actions/runs/46224612752)
+- Related public research notes study centered intervals and prime-pair graphs. [Centered exact products](https://github.com/DenisUkranian/erdos-708-research/blob/main/research/twelve_routes_2026_11_26/EXACT_PRODUCTS.md) · [Loopless prime-pair notes](https://github.com/pathscale/erdos-708-asymptotic)
+
+The public claims above are attributed to their sources. Priority for the exact semiprime formula remains unconfirmed.
