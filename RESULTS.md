@@ -1,6 +1,6 @@
 # Computational verification
 
-Reproduced on 2 December 2026 (Brisbane time) on a Mac using Python 3.15.2, with assertions enabled. The supplied verifier exited with status 0.
+Reproduced on 2 December 2026 (Brisbane time) on a Mac using Python 3.15.2, with assertions enabled. The supplied verifier exited with status 0. These checks refer to the [original research note](https://github.com/wmikaera/erdos-708-semiprime/blob/900991b9b8caf1ffa40712867698d4be056bb7ac/Erdos708_Research_Note.pdf).
 
 ## Supplied verifier stdout
 
@@ -37,13 +37,18 @@ For $n=3$, use $\{77,91,143\}$ and $[5935,6077]$. For $n=4,6,8,10$, take the fir
 
 The separate implementation also recomputed the component bounds from the three inequalities on page 5. It enumerated incidence sets by their sizes, checked that each incidence graph was a tree, and tested explicit edge deletions against the low-prime degree constraints. It recovered all six pattern counts, `96, 378, 272, 756, 123, 180` in the note's order, and the same upper bounds for $n=1,\ldots,13$.
 
-These checks reproduce the finite calculations and particular interval minima. The universal upper bound relies on the mathematical argument in the research note. The reproduction provides no peer review or full formal verification.
+These checks reproduce the finite calculations and particular interval minima. The universal upper bound relies on the mathematical argument in the original research note. The reproduction provides no peer review or full formal verification.
 
 ## Source file hashes
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
-| `Erdos708_Research_Note.pdf` | 129351 | `315d1710798f0c6eaa93ee732d723681909e8ff4f7d06ec8d0e2c36d85c7043b` |
+| [Original `Erdos708_Research_Note.pdf`](https://github.com/wmikaera/erdos-708-semiprime/blob/900991b9b8caf1ffa40712867698d4be056bb7ac/Erdos708_Research_Note.pdf) | 129351 | `315d1710798f0c6eaa93ee732d723681909e8ff4f7d06ec8d0e2c36d85c7043b` |
 | `verify_erdos708.py` | 7859 | `1bfb32cdf4f8183b63301e58bd112a54517f453d5c7dcd0e616eef5eee5a9921` |
 
-Check a local copy with `shasum -a 256 Erdos708_Research_Note.pdf verify_erdos708.py`.
+Check the original PDF and verifier from a local clone:
+
+```sh
+git show 900991b9b8caf1ffa40712867698d4be056bb7ac:Erdos708_Research_Note.pdf | shasum -a 256
+shasum -a 256 verify_erdos708.py
+```

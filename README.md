@@ -1,6 +1,6 @@
 # Erdős Problem #708: the exact semiprime case
 
-Private research by Mikaera Workman. The [research note](Erdos708_Research_Note.pdf) contains the proposed proof. [Results](RESULTS.md) records the computational checks, and [References](REFERENCES.md) records the published background and public proof claims.
+Private research by Mikaera Workman. The [published semiprime audit](Erdos708_Research_Note.pdf) derives the semiprime formula for $n\ge 14$ and includes the worked case $g_2(100)=177$. The [Zenodo record](https://doi.org/10.5281/zenodo.24740432) provides the citation. The [original research note](https://github.com/wmikaera/erdos-708-semiprime/blob/900991b9b8caf1ffa40712867698d4be056bb7ac/Erdos708_Research_Note.pdf) contains the proposal for all $n$. [Results](RESULTS.md) records the computational checks, and [References](REFERENCES.md) records the published background and public proof claims.
 
 ## The interval product problem
 
@@ -8,9 +8,9 @@ Let $A$ be a set of $n$ distinct integers at least 2. Set $M=\max A$, and let $I
 
 The unrestricted problem asks whether the worst-case minimum $g(n)$ satisfies $g(n)\le (2+o(1))n$, or even $g(n)\le 2n$ for every $n$. Both questions allow arbitrary inputs $A$. Here $g_2(n)$ restricts the inputs to semiprimes, which have exactly two prime factors counted with multiplicity. Prime squares are included. The interval elements can be arbitrary positive integers.
 
-## Proposed theorem
+## Original note’s proposed theorem
 
-For every $n\ge 1$, the note proposes the exact worst-case minimum
+For every $n\ge 1$, the original research note proposes the exact worst-case minimum
 
 $$
 g_2(n)=2n-\left\lceil\sqrt{6n}-\frac32\right\rceil+e(n),

@@ -1,17 +1,17 @@
 cff-version: 1.2.0
-message: "Use this provisional citation for the private research draft."
+message: "If you cite the semiprime audit, use the preferred Zenodo citation below."
 title: "Erdős Problem 708 Research Note: The Exact Semiprime Case"
 type: software
 authors:
   - given-names: Mikaera
     family-names: Workman
 repository-code: "https://github.com/wmikaera/erdos-708-semiprime"
-abstract: "Research draft proposing an exact formula for the semiprime restriction of the Erdős–Surányi interval product problem, with a Python verifier for finite computations."
+abstract: "Companion repository for the published audit of the semiprime restriction of the Erdős–Surányi interval product problem, including the original research note’s Python verifier."
 preferred-citation:
-  type: unpublished
-  title: "Erdős Problem 708 Research Note: The Exact Semiprime Case"
+  type: report
+  title: "The Semiprime Case of Erdős Problem #708"
   authors:
     - given-names: Mikaera
       family-names: Workman
   year: 2026
-  notes: "Private research note dated 1 December 2026. Provisional citation."
+  doi: "10.5281/zenodo.24740432"

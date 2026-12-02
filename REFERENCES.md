@@ -4,7 +4,7 @@ Status checked on 2 December 2026 (Brisbane time).
 
 ## Published background
 
-- Pál Erdős and János Surányi. *Megjegyzések egy versenyfeladathoz.* Matematikai Lapok **10** (1959), 39–48. Section 6 gives the upper bound for three inputs. Section 9 proves the unrestricted asymptotic lower bound using products of primes, including squares. The three-semiprime example on page 6 of this repository's note is classical. [1959 paper](https://www.renyi.hu/~p_erdos/1959-07.pdf)
+- Pál Erdős and János Surányi. *Megjegyzések egy versenyfeladathoz.* Matematikai Lapok **10** (1959), 39–48. Section 6 gives the upper bound for three inputs. Section 9 proves the unrestricted asymptotic lower bound using products of primes, including squares. The three-semiprime example on page 6 of the [original research note](https://github.com/wmikaera/erdos-708-semiprime/blob/900991b9b8caf1ffa40712867698d4be056bb7ac/Erdos708_Research_Note.pdf) is classical. [1959 paper](https://www.renyi.hu/~p_erdos/1959-07.pdf)
 - Pál Erdős. *Some of my forgotten problems in number theory.* Hardy–Ramanujan Journal **15** (1992), 34–50. Section 1 revisits the interval problem and asks for an unrestricted asymptotic upper bound and the stronger $2n$ bound. [1992 paper](https://hrj.episciences.org/125/pdf)
 - Thomas F. Bloom, *Erdős Problem #708*, and the community record. We use the minimum-cover or at-most convention, which expresses a worst-case bound even when the interval contains fewer elements than that bound. [Problem entry](https://www.erdosproblems.com/708) · [Formulation and history](https://erdosproblems.ai/problems/708)
 
